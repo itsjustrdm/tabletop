@@ -1,0 +1,8 @@
+services:
+  web-public:
+    build:
+      context: ../..
+      dockerfile: apps/web-public/Containerfile
+    ports:
+      - "3000:3000"
+

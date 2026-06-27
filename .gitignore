@@ -1,0 +1,40 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Logs and temp files
+*.log
+*.pid
+*.tmp
+tmp/
+.tmp/
+
+# Node and frontend build output
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Container artifacts
+*.tar
+podman-data/
+
+# Obsidian local workspace state
+.obsidian/workspace.json
+.obsidian/workspaces.json
+
